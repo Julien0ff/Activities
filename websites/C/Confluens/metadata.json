@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.premid.app/metadata/1.17",
+  "apiVersion": 1,
+  "author": {
+    "name": "Julien0ff",
+    "id": "1064801165201641592"
+  },
+  "service": "Confluens",
+  "description": {
+    "en": "Timetables, line maps and driver console of the Seine Sud-Est bus network (Roblox).",
+    "fr": "Horaires, plans de ligne et pupitre conducteur du réseau de bus Seine Sud-Est (Roblox)."
+  },
+  "url": "confluens.thefoxy.me",
+  "regExp": "^https?[:][/][/]confluens[.]thefoxy[.]me[/]",
+  "version": "1.0.0",
+  "logo": "https://confluens.thefoxy.me/icons/icon-512.png",
+  "thumbnail": "https://confluens.thefoxy.me/icons/icon-512.png",
+  "color": "#1F2A44",
+  "category": "games",
+  "tags": [
+    "roblox",
+    "bus",
+    "transport",
+    "timetable"
+  ],
+  "settings": [
+    {
+      "id": "showLine",
+      "title": "Afficher la ligne conduite",
+      "icon": "fas fa-bus",
+      "value": true
+    },
+    {
+      "id": "showStop",
+      "title": "Afficher le prochain arrêt",
+      "icon": "fas fa-map-marker-alt",
+      "value": true
+    }
+  ]
+}
