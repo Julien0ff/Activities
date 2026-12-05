@@ -33,6 +33,7 @@ presence.on('UpdateData', async () => {
   ])
   const state = readState()
   const data: PresenceData = {
+    name: 'Confluens',
     largeImageKey: LOGO,
     startTimestamp: browsingTimestamp,
   }
@@ -44,9 +45,11 @@ presence.on('UpdateData', async () => {
           ? `Prochain arrêt : ${state.nextStop}`
           : `Vers ${state.destination}`)
       : `Départ ${state.departureTime} vers ${state.destination}`
+    // Le logo de la ligne en grand, celui de Confluens dans le rond
     if (state.lineLogo) {
-      data.smallImageKey = state.lineLogo
-      data.smallImageText = `Ligne ${state.line}`
+      data.largeImageKey = state.lineLogo
+      data.smallImageKey = LOGO
+      data.smallImageText = 'Confluens'
     }
   }
   else {
