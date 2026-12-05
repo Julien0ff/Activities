@@ -53,8 +53,9 @@ presence.on('UpdateData', async () => {
     }
   }
   else {
-    data.details = 'Sur Confluens'
-    data.state = state.pageLabel || 'Accueil'
+    // Le titre affiche déjà « Confluens » : la page, puis le réseau
+    data.details = state.pageLabel || 'Accueil'
+    data.state = 'Réseau Seine Sud-Est'
   }
 
   presence.setActivity(data)
